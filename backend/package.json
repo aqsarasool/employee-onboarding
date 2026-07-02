@@ -1,0 +1,26 @@
+{
+  "name": "onboarding-backend",
+  "version": "1.0.0",
+  "description": "Employee Onboarding Management System Backend",
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^2.1.4",
+    "cors": "^2.8.6",
+    "dotenv": "^16.4.1",
+    "express": "^4.21.2",
+    "express-validator": "^7.0.0",
+    "jsonwebtoken": "^9.0.3",
+    "multer": "^2.2.0",
+    "mysql2": "^3.22.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
